@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kierra | Official Music Site</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Kierra</h1>
+    <p>Atlanta-Born • Confident • Unapologetic</p>
+    <a href="#music" class="btn">Listen Now</a>
+  </header>
+
+  <!-- MUSIC -->
+  <section id="music" class="section">
+    <h2>Music</h2>
+    <p>Stream my latest tracks on your favorite platform.</p>
+
+    <div class="links">
+      <a href="#" target="_blank">Spotify</a>
+      <a href="#" target="_blank">Apple Music</a>
+      <a href="#" target="_blank">SoundCloud</a>
+      <a href="#" target="_blank">YouTube</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section dark">
+    <h2>About Me</h2>
+    <p>
+      I’m an Atlanta artist bringing real stories, hard energy,
+      and unapologetic confidence. Every track is power, survival,
+      and self‑expression.
+    </p>
+  </section>
+
+  <!-- SOCIALS -->
+  <section class="section">
+    <h2>Connect</h2>
+    <div class="links">
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="#">Twitter/X</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Kierra. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
